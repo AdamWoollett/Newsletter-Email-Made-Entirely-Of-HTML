@@ -10,8 +10,7 @@ HTML5
 ## Project Structure
 ```
 Newsletter-Email-Made-Entirely-Of-HTML/
-└─Project-Photos  # Screenshots of the project deployment on Vercel for easy reference
-├    └─ Reference_Image.png
+└─Project-Photos/  # Screenshots of the project deployment on Vercel for easy reference.
 ├─README.md
 └─index.html      # Landing page.
 ```
